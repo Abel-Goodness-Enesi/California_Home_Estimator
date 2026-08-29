@@ -260,4 +260,4 @@ with tab_model:
     st.dataframe(weights_df, use_container_width=True, hide_index=True)
 
 st.divider()
-st.caption("Built from first principles - no pre-trained model, no sklearn regressor. Just derived math and numpy.")
+st.caption("Built from first principles -- no pre-trained model, no sklearn regressor. Just derived math and numpy.")
